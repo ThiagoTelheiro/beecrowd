@@ -1,4 +1,4 @@
-const prompt = require("prompt-sync")();
+
 
 let valorCompra = Number(prompt("Valor da compra R$: "));
 
